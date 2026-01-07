@@ -9,5 +9,4 @@ public class CinelogiaApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(CinelogiaApplication.class, args);
 	}
-
 }
